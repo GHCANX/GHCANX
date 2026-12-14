@@ -12,7 +12,9 @@ Full-stack and systems developer in Toronto. I build web platforms on **Cloudfla
 
 #### Open source
 - **[melee-stagebuilder](https://github.com/GHCANX/melee-stagebuilder)**: in-game stage editor for Melee
-- **[melee-unlocked-stagebuilder](https://github.com/GHCANX/melee-unlocked-stagebuilder)**: Melee Unlocked with the Stage Builder built in
+- **[melee-unlocked](https://github.com/GHCANX/melee-unlocked)**: fork of [Melee Unlocked](https://github.com/Hero88go/melee-unlocked), the native PC source port of Melee, with several features accepted upstream
+  - **Accepted upstream:** Linux Qt launcher and Linux online lobby fixes, Linux AppImage release, the in-game Stage Builder (build stages and play them in VS and online), replay export to MP4, and translations of the F1 settings into the launcher's eight languages
+  - **In the fork:** Windows release as one self-unpacking exe with updates, release workflows and faster CI, a Custom stages page in the launchers, physics stages, replays that play on custom stages, in-game text (menus and chat) in the player's language, and Linux launcher chat, emoji and leaderboard pages
 - **[slippi-direct-link](https://github.com/GHCANX/slippi-direct-link)**: click-to-connect deep links for Slippi netplay
 
 **Stack:** Python · PHP · TypeScript · Bash · SQL · Laravel · Odoo · Cloudflare · Docker · Nginx · Redis
