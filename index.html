@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rowen PM terminal</title>
+<meta name="claude:search" content="A command-line style explorer for the websites and open-source projects of rowenpm.work and the GHCANX GitHub account. Visitors type commands such as ls, open, grep and log, or tap suggested commands, to browse projects, links and recent activity. Styled as a full-width terminal window with a red accent. A shell, console or CLI portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--mute:light-dark(#6b6b6b,#9a9a9a);--term:#141414;--tx:#ececec;--dim:#8a8a8a;--red:#ff3355}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+:focus-visible{outline:2px solid #e4002b;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{border-top:10px solid var(--ink);padding:20px 0 18px}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 24px}
+h1{font-stretch:112%;font-weight:800;line-height:1.05;margin:0;font-size:clamp(32px,5vw,48px)}
+.top p{margin:6px 0 0;color:var(--mute);max-width:52ch}
+.top a{font-weight:600;text-decoration:none;color:inherit}.top a:hover{color:#e4002b}
+</style>
+<header><div class="wrap top">
+  <div><h1>rowenpm.work, in a shell</h1><p>Type a command or tap one below. Try <b>ls</b>, <b>open melee-unlocked</b>, <b>grep cloudflare</b> or <b>log</b>.</p></div>
+  <a href="https://github.com/GHCANX">github.com/GHCANX ↗</a>
+</div></header>
+
+<style>
+.win{background:var(--term);color:var(--tx);border-radius:10px;overflow:hidden;box-shadow:0 20px 50px -20px #0007;margin-bottom:40px}
+.tb{display:flex;align-items:center;gap:8px;padding:10px 14px;background:#222;font:600 13px Archivo,sans-serif;color:var(--dim)}
+.tb i{width:12px;height:12px;border-radius:50%;background:#444}.tb i:first-child{background:var(--red)}
+.tb span{margin-left:8px}
+#out{font:14.5px/1.6 "JetBrains Mono",ui-monospace,Menlo,monospace;padding:16px 18px 4px;height:clamp(380px,58vh,600px);overflow-y:auto;overflow-wrap:anywhere}
+#out .cmd{color:var(--tx)}#out .p{color:var(--red);font-weight:700}
+#out .dim{color:var(--dim)}#out .r{color:var(--red)}#out b{color:#fff}
+#out a{color:var(--tx);text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:3px}
+#out a:hover{color:var(--red)}
+#out .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:0 18px}
+#out .x{all:unset;cursor:pointer;color:var(--tx)}#out .x:hover,#out .x:focus-visible{color:var(--red);outline:none;text-decoration:underline}
+#out .card{border-left:3px solid var(--red);padding:4px 0 4px 14px;margin:6px 0 10px;max-width:72ch}
+#out .blk{margin:14px 0 0;padding-bottom:12px;border-bottom:1px dashed #333;transition:opacity .3s}
+#out .blk.old{opacity:.55}#out .blk.old:hover{opacity:1}
+#out .hd{display:flex;align-items:center;gap:10px;margin:0 -18px 8px;padding:6px 18px;background:#1e1e1e;border-left:3px solid var(--red)}
+#out .blk.old .hd{border-left-color:#555}
+#out .hd .p{color:var(--red)}#out .hd .cmd{font-weight:700;color:#fff}
+#out .st{margin-left:auto;display:flex;gap:12px;font-size:12.5px;color:var(--dim);white-space:nowrap}
+#out .ok{color:#7ddc9a}#out .bad{color:var(--red)}#out .sp{color:var(--red)}
+#out .ld{padding:2px 0}
+@media(max-width:600px){#out .tm{display:none}}
+form.sent label{animation:blip .16s}form.sent #cmd{color:var(--red)}
+@keyframes blip{50%{transform:scale(1.12);text-shadow:0 0 12px var(--red)}}
+form.auto #cmd{color:#fff}
+#cmd{caret-shape:block}#cmd:read-only{caret-color:transparent}
+#hint{font:13px "JetBrains Mono",monospace;color:var(--dim);padding:0 18px;min-height:0;white-space:pre-wrap}#hint:empty{display:none}
+.bar{display:block;color:var(--red)}
+form{display:flex;align-items:center;gap:10px;padding:8px 18px 14px;font:14.5px "JetBrains Mono",ui-monospace,monospace}
+form label{color:var(--red);font-weight:700;white-space:nowrap}
+#cmd{flex:1;font:inherit;font-size:16px;background:transparent;border:0;color:var(--tx);caret-color:var(--red);min-height:40px;outline:none}
+.sug{display:flex;gap:8px;overflow-x:auto;padding:10px 18px 14px;border-top:1px solid #2a2a2a;scrollbar-width:thin}
+.sug button{flex:none;font:600 13px "JetBrains Mono",monospace;min-height:38px;padding:0 12px;border:1px solid #3a3a3a;background:#1c1c1c;color:var(--tx);border-radius:6px;cursor:pointer}
+.sug button:hover{border-color:var(--red);color:var(--red)}
+</style>
+<main class="wrap">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><span>guest@rowenpm.work: ~/projects</span></div>
+    <div id="out" role="log" aria-live="polite"></div>
+    <form id="f" autocomplete="off"><label for="cmd">guest@rowenpm $</label><input id="cmd" spellcheck="false" autocapitalize="off" aria-label="Command"></form>
+    <div id="hint" aria-live="polite"></div>
+    <div class="sug" id="sug"></div>
+  </div>
+</main>
+
+<style>
+footer{background:var(--ink);color:var(--bg);padding:30px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px}
+footer a{color:inherit;font-weight:700;text-decoration:none;border-bottom:2px solid #e4002b}
+</style>
+<footer><div class="wrap"><span>support@rowenpm.work</span><a href="https://signal.rowenpm.work">Signal group</a><a href="https://rowenpm.work">rowenpm.work</a><a href="https://github.com/GHCANX">GitHub</a></div></footer>
+
+<script>
+{
+const gh=r=>"https://github.com/GHCANX/"+r;
+const I=[
+ {id:"mu",n:"melee-unlocked",ab:"MU",k:"repo",c:"melee",d:"Super Smash Bros. Melee as a true source port for Windows and Linux: compiled natively from its decompiled C source, with no emulation, unlocked FPS and Slippi and YouGame rollback online play.",lang:"C++",lic:"GPL-3.0",st:1,up:"2026-12-20",fork:"Hero88go/melee-unlocked",t:["source port","rollback","windows","linux","slippi"],l:[["repo",gh("melee-unlocked")]]},
+ {id:"sb",n:"melee-stagebuilder",ab:"SB",k:"repo",c:"melee",d:"In-game stage editor for Super Smash Bros. Melee (NTSC 1.02) that exports your stages as xdelta patches.",lang:"Python",lic:"Other",st:1,up:"2026-12-19",t:["stage editor","xdelta","modding"],l:[["repo",gh("melee-stagebuilder")]]},
+ {id:"ma",n:"manacle",ab:"MA",k:"site",c:"web",d:"Website for the Toronto metal band MANACLE, built on Cloudflare Pages and Workers with D1, R2 audio streaming and Mailgun for booking inquiries.",lang:"TypeScript",lic:"Other",st:1,up:"2026-12-19",t:["cloudflare","workers","d1","r2","mailgun"],l:[["site","https://manacle.net"],["repo",gh("manacle")]]},
+ {id:"mus",n:"melee-unlocked-stagebuilder",ab:"US",k:"repo",c:"melee",d:"Fork of Melee Unlocked with the native in-game Stage Builder built in: VS Mode entry, custom stages online, and Linux and Windows CI. Archived.",lang:"C++",lic:"GPL-3.0",st:1,up:"2026-12-17",arch:true,t:["stage builder","online","ci","linux"],l:[["repo",gh("melee-unlocked-stagebuilder")]]},
+ {id:"pf",n:"postfalcon-cloudflare",ab:"PF",k:"repo",c:"cloud",d:"A Cloudflare-native port of Postfalcon, the open-source social media scheduler. Runs on Workers with D1 (SQLite), R2 and Workflows, for self-hosted publishing to Mastodon, Bluesky and more.",lang:"JavaScript",lic:"AGPL-3.0",st:2,up:"2026-12-17",fork:"postfalcon/postfalcon",t:["cloudflare","workers","d1","r2","self-hosted"],l:[["repo",gh("postfalcon-cloudflare")]]},
+ {id:"pr",n:"GHCANX",ab:"GH",k:"repo",c:"infra",d:"Profile README: full-stack and systems developer building web platforms, privacy-focused payment systems, Cloudflare applications and open-source Melee tools. Currently working on Laravel projects.",st:1,up:"2026-12-14",t:["php","laravel","python","typescript","linux"],l:[["repo",gh("GHCANX")]]},
+ {id:"te",n:"TES3MP-DEPLOYMENT",ab:"TE",k:"repo",c:"infra",d:"One-command TES3MP (Morrowind multiplayer) dedicated server deployment for Linux VPS and Docker, with automated install, hardened systemd services, backups, upgrades and container images.",lang:"Shell",st:1,up:"2026-12-10",fork:"RowenPM/TES3MP-DEPLOYMENT",t:["docker","systemd","linux","game server","self-hosted"],l:[["repo",gh("TES3MP-DEPLOYMENT")]]},
+ {id:"sd",n:"slippi-direct-link",ab:"SD",k:"repo",c:"melee",d:"Click-to-connect deep links for Slippi direct connect codes (slippi://connect): architecture, specs, a test web page and cross-repo coordination.",lang:"Python",st:0,up:"2026-11-25",t:["slippi","deep links","netplay"],l:[["repo",gh("slippi-direct-link")]]},
+ {id:"sj",n:"slippi-js-analyzer",ab:"SJ",k:"repo",c:"melee",d:"Parses Slippi .slp replay files and computes match stats.",lang:"TypeScript",lic:"LGPL-3.0",st:0,up:"2026-10-16",fork:"project-slippi/slippi-js",t:["slippi","replays","stats"],l:[["repo",gh("slippi-js-analyzer")]]},
+ {id:"ss",n:"ssbm.win",ab:"SW",k:"site",c:"melee",d:"A player portal for the Super Smash Bros. Melee community.",t:["melee","community"],l:[["site","https://ssbm.win"]]},
+ {id:"xm",n:"xmrship.com",ab:"XM",k:"site",c:"web",d:"Buy shipping labels and pay with Monero.",t:["monero","commerce","privacy"],l:[["site","https://xmrship.com"]]},
+ {id:"ec",n:"endlesscarousel.pink",ab:"EC",k:"site",c:"web",d:"Website for a tattoo studio.",t:["client site"],l:[["site","https://endlesscarousel.pink"]]}
+];
+
+const $=id=>document.getElementById(id),out=$("out"),inp=$("cmd");
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pd=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
+const ago=s=>{const t=new Date();t.setHours(0,0,0,0);const d=Math.round((t-pd(s))/864e5);return d<=0?"today":d==1?"yesterday":d<30?d+" days ago":Math.round(d/30)+" mo ago"};
+const C={melee:"Melee & Slippi",web:"Websites & commerce",cloud:"Cloudflare apps",infra:"Infra & servers"};
+const x=(c,label)=>`<button class="x" data-c="${esc(c)}">${esc(label??c)}</button>`;
+const find=s=>{s=(s||"").toLowerCase().trim();return I.find(i=>i.n.toLowerCase()==s||i.id==s)||I.find(i=>i.n.toLowerCase().startsWith(s)&&s)};
+let hist=[],hi=0,log=[];
+function print(h){const d=document.createElement("div");d.innerHTML=h;out.appendChild(d);out.scrollTop=out.scrollHeight}
+function row(i){return `${x("open "+i.n,(i.k=="site"?"◆ ":"▸ ")+i.n)}`}
+const cmds={
+ help:()=>`<span class="dim">commands</span><div class="g">${[["ls","list everything"],["ls sites","live websites"],["ls repos","repositories"],["tree","group by topic"],["open &lt;name&gt;","details and links"],["grep &lt;word&gt;","search descriptions and tags"],["log","recent pushes"],["stats","languages and counts"],["random","open something at random"],["whoami","about"],["contact","get in touch"],["clear","clear the screen"]].map(([a,b])=>`<span>${x(a.replace(/&lt;.*&gt;/,"").trim(),a.replace(/&lt;/g,"<").replace(/&gt;/g,">"))} <span class="dim">${b}</span></span>`).join("")}</div>`,
+ whoami:()=>`<b>GHCANX</b> <span class="dim">· rowenpm.work · Canada</span><br>Full-stack and systems developer: web platforms, privacy-focused payments, Cloudflare apps and open-source Melee tools.<br><span class="dim">now:</span> working on Laravel projects`,
+ ls:a=>{let L=I;if(a=="sites")L=I.filter(i=>i.k=="site");else if(a=="repos")L=I.filter(i=>i.k=="repo");else if(a&&C[a])L=I.filter(i=>i.c==a);else if(a)return `<span class="r">ls: ${esc(a)}: no such group</span> <span class="dim">try sites, repos, melee, web, cloud, infra</span>`;return `<div class="g">${L.map(row).join("")}</div><span class="dim">${L.length} item${L.length==1?"":"s"} · ◆ live site · ▸ repo</span>`},
+ tree:()=>Object.entries(C).map(([k,v])=>{const L=I.filter(i=>i.c==k);return `${x("ls "+k,v+"/")}<br>${L.map((i,j)=>`<span class="dim">${j==L.length-1?"└──":"├──"}</span> ${row(i)}`).join("<br>")}`}).join("<br>"),
+ open:a=>{const i=find(a);if(!i)return `<span class="r">open: ${esc(a||"")}: not found</span> <span class="dim">try </span>${x("ls")}`;
+  const f=[i.lang&&["lang",i.lang],i.lic&&["license",i.lic],i.st!=null&&["stars","★".repeat(i.st)||"0"],i.up&&["updated",ago(i.up)],i.fork&&["fork of",i.fork],i.arch&&["status","archived"]].filter(Boolean);
+  return `<div class="card"><b>${esc(i.n)}</b> <span class="dim">${i.k=="site"?"live website":"repository"} · ${C[i.c]}</span><br>${esc(i.d)}<br>${f.map(([a,b])=>`<span class="dim">${a.padEnd(8,"\u00a0")}</span>${esc(b)}`).join("<br>")}<br><span class="dim">tags&nbsp;&nbsp;&nbsp;&nbsp;</span>${i.t.map(t=>x("grep "+t,"#"+t.replace(/ /g,"-"))).join(" ")}<br>${i.l.map(([a,u])=>`<span class="dim">${a.padEnd(8,"\u00a0")}</span><a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace("https://",""))}</a>`).join("<br>")}</div>`},
+ grep:a=>{if(!a)return `<span class="r">usage: grep &lt;word&gt;</span>`;const s=a.toLowerCase(),L=I.filter(i=>[i.n,i.d,i.lang,...i.t].join(" ").toLowerCase().includes(s));if(!L.length)return `<span class="dim">no matches for “${esc(a)}”</span>`;const re=new RegExp("("+s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")","ig");return L.map(i=>`${row(i)}<span class="dim">:</span> ${esc(i.d).replace(re,'<span class="r">$1</span>')}`).join("<br>")},
+ log:()=>I.filter(i=>i.up).sort((a,b)=>b.up.localeCompare(a.up)).map(i=>`<span class="r">${i.up}</span> ${row(i)} <span class="dim">(${ago(i.up)})</span>`).join("<br>"),
+ stats:()=>{const m={};I.forEach(i=>i.lang&&(m[i.lang]=(m[i.lang]||0)+1));const mx=Math.max(...Object.values(m));return `<b>${I.filter(i=>i.k=="site").length}</b> live sites · <b>9</b> public repos · <b>${I.filter(i=>i.c=="melee").length}</b> Melee projects<br>`+Object.entries(m).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`${k.padEnd(11,"\u00a0")}<span class="r">${"█".repeat(v*4)}</span><span class="dim">${"░".repeat((mx-v)*4)} ${v}</span>`).join("<br>")},
+ random:()=>cmds.open(I[Math.floor(Math.random()*I.length)].n),
+ contact:()=>`email&nbsp;&nbsp;&nbsp;support@rowenpm.work<br>signal&nbsp;&nbsp;<a href="https://signal.rowenpm.work" target="_blank" rel="noopener">signal.rowenpm.work</a><br>github&nbsp;&nbsp;<a href="https://github.com/GHCANX" target="_blank" rel="noopener">github.com/GHCANX</a>`,
+ clear:()=>"",
+ sudo:()=>`<span class="r">guest is not in the sudoers file.</span> <span class="dim">This incident will be reported to the Melee community.</span>`
+};
+function run(line,o){
+ line=line.trim();if(!line)return;
+ if(busy&&!o?.boot){queue.push(line);return}
+ return exec(line,o||{});
+}
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const sleep=ms=>new Promise(r=>setTimeout(r,RM?0:ms));
+const SP="⠋⠙⠹⠸⠼⠴⠦⠧⠇⠏";
+const LBL={ls:"reading ~/projects",tree:"walking directory tree",open:"fetching project",grep:"searching index",log:"reading git log",stats:"counting languages",random:"rolling dice",whoami:"resolving identity",contact:"loading contact card",help:"loading manual",sudo:"checking permissions"};
+const now=()=>new Date().toLocaleTimeString("en-CA",{hour12:false});
+let busy=false,queue=[],boot=false;
+async function typeIn(line){inp.value="";$("f").classList.add("auto");for(const ch of line){if(boot===null)return false;inp.value+=ch;await sleep(32+Math.random()*48)}await sleep(180);$("f").classList.remove("auto");return true}
+async function exec(line,{anim=true,quiet=false}={}){
+ busy=true;inp.readOnly=true;
+ const [c,...r]=line.split(/\s+/),a=r.join(" "),cl=c.toLowerCase(),fn=cmds[cl];
+ if(!quiet){hist.push(line);hi=hist.length}
+ if(anim){$("f").classList.add("sent");await sleep(160);$("f").classList.remove("sent")}
+ inp.value="";
+ if(cl=="clear"){
+  if(anim){out.querySelectorAll(".blk").forEach((b,i)=>b.animate([{opacity:1,transform:"none"},{opacity:0,transform:"translateY(-12px)"}],{duration:RM?0:260,delay:RM?0:i*30,fill:"forwards"}));await sleep(260+out.children.length*30)}
+  out.innerHTML="";log=[];return done();
+ }
+ out.querySelectorAll(".blk").forEach(b=>b.classList.add("old"));
+ const b=document.createElement("section");b.className="blk";
+ b.innerHTML=`<div class="hd"><span class="p">❯</span><span class="cmd"></span><span class="st"><span class="sp"></span><span class="tm">${now()}</span></span></div><div class="ld"></div><div class="res"></div>`;
+ b.querySelector(".cmd").textContent=line;
+ out.appendChild(b);
+ if(anim)b.animate([{opacity:0,transform:"translateY(8px)"},{opacity:1,transform:"none"}],{duration:RM?0:220,easing:"ease-out"});
+ out.scrollTo({top:out.scrollHeight,behavior:RM||!anim?"auto":"smooth"});
+ const t0=performance.now(),res=fn?fn(a):`<span class="r">${esc(c)}: command not found</span> <span class="dim">type</span> ${x("help")}`;
+ const sp=b.querySelector(".sp"),ld=b.querySelector(".ld");
+ if(anim&&!RM){
+  const dur=fn?(cl=="help"||cl=="whoami"?380:520+Math.random()*420):240,W=22;let f=0;
+  const tick=setInterval(()=>{sp.textContent=SP[f++%SP.length];const p=Math.min(1,(performance.now()-t0)/dur),n=Math.round(p*W);ld.innerHTML=`<span class="r">${SP[f%SP.length]}</span> <span class="dim">${esc(LBL[cl]||"running")}…</span> <span class="r">${"█".repeat(n)}</span><span class="dim">${"░".repeat(W-n)} ${Math.round(p*100)}%</span>`},70);
+  await sleep(dur);clearInterval(tick);
+ }
+ ld.remove();
+ const rs=b.querySelector(".res");rs.innerHTML=res;
+ const ok=!!fn,ms=Math.round(performance.now()-t0);
+ sp.className=ok?"ok":"bad";sp.textContent=ok?`✓ ${(ms/1000).toFixed(2)}s`:"✗ exit 127";
+ if(anim&&!RM){const h=rs.scrollHeight,lines=Math.max(1,Math.round(h/23));
+  out.scrollTo({top:Math.max(0,Math.min(b.offsetTop-10,out.scrollHeight)),behavior:"smooth"});
+  const an=rs.animate([{clipPath:"inset(0 0 100% 0)"},{clipPath:"inset(0 0 0 0)"}],{duration:Math.min(1100,90+lines*55),easing:`steps(${lines},end)`});
+  const follow=setInterval(()=>{if(b.offsetHeight<out.clientHeight)out.scrollTop=out.scrollHeight},60);
+  await an.finished.catch(()=>{});clearInterval(follow);
+  if(b.offsetHeight<out.clientHeight)out.scrollTop=out.scrollHeight;
+ }else out.scrollTop=out.scrollHeight;
+ log.push(line);
+ return done();
+}
+function done(){
+ window.claude?.hot?.snapshot?.(()=>({log:log.slice(-30),hist:hist.slice(-50)}));
+ busy=false;inp.readOnly=false;
+ if(queue.length&&boot!==true){const n=queue.shift();busy=true;return typeIn(n).then(()=>exec(n))}
+}
+const SUG=["help","ls","tree","open melee-unlocked","grep cloudflare","log","stats","random","contact","clear"];
+$("sug").innerHTML=SUG.map(s=>`<button type="button" data-c="${s}">${s}</button>`).join("");
+async function auto(line){if(boot===true)boot=null;if(busy){queue.push(line);return}busy=true;await typeIn(line);busy=false;run(line)}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-c]");if(b){auto(b.dataset.c);inp.focus({preventScroll:true})}});
+$("f").addEventListener("submit",e=>{e.preventDefault();if(busy)return;run(inp.value)});
+inp.addEventListener("keydown",e=>{
+ if(boot===true){boot=null}
+ if(busy&&e.key!="Tab"){if(e.key=="Enter")e.preventDefault();return}
+ if(e.key=="ArrowUp"&&hi>0){e.preventDefault();inp.value=hist[--hi]}
+ else if(e.key=="ArrowDown"){e.preventDefault();hi=Math.min(hist.length,hi+1);inp.value=hist[hi]||""}
+ else if(e.key=="Tab"){e.preventDefault();const v=inp.value,[c,...r]=v.split(" ");
+  if(!r.length){const m=Object.keys(cmds).filter(k=>k.startsWith(c));if(m.length==1)inp.value=m[0]+" ";else if(m.length)hint(m)}
+  else{const a=r.join(" ").toLowerCase(),m=I.map(i=>i.n).filter(n=>n.toLowerCase().startsWith(a));if(m.length==1)inp.value=c+" "+m[0];else if(m.length)hint(m)}}
+ else if(e.key=="l"&&e.ctrlKey){e.preventDefault();auto("clear")}
+});
+function hint(m){$("hint").textContent=m.join("   ");clearTimeout(hint.t);hint.t=setTimeout(()=>$("hint").textContent="",2600)}
+out.addEventListener("click",e=>{if(!e.target.closest("a,button")&&!getSelection().toString())inp.focus({preventScroll:true})});
+const start=async d=>{
+ if(d?.log?.length){hist=d.hist||[];hi=hist.length;for(const l of d.log)await exec(l,{anim:false,quiet:true});return}
+ print(`<span class="dim">Last login: ${new Date().toDateString()} on ttys000</span>`);
+ boot=true;await sleep(450);
+ for(const l of ["whoami","ls"]){if(boot!==true)break;busy=true;const ok=await typeIn(l);busy=false;if(!ok||boot!==true){inp.value="";break}await exec(l,{quiet:true});await sleep(250)}
+ boot=false;if(queue.length&&!busy){const n=queue.shift();busy=true;await typeIn(n);exec(n)}
+};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
