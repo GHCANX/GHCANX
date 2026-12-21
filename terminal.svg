@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="382" viewBox="0 0 880 382" role="img" aria-labelledby="ttl desc" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="ttl">GHCANX projects terminal</title>
+<desc id="desc">An animated terminal that types whoami, ls, open melee-unlocked and log to tour the projects on rowenpm.work and github.com/GHCANX.</desc>
+<style>
+.tx,.dim,.p,.cmd,.b,.r,.u,.ok,.bad,.cta,.title{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono","Liberation Mono",monospace;font-size:14px}
+.tx{fill:#e6e6e6}.dim{fill:#8a8a8a}.p{fill:#ff3355;font-weight:700}.cmd{fill:#fff;font-weight:700}
+.b{fill:#fff;font-weight:700}.r{fill:#ff6680}.u{fill:#e6e6e6;text-decoration:underline}
+.ok{fill:#7ddc9a;font-size:12.5px}.bad{fill:#ff3355;font-size:12.5px}
+.cta{fill:#fff;font-weight:700}.title{fill:#8a8a8a;font-size:12.5px}
+.blink{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.spin{transform-box:view-box;animation:spin .7s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:0s!important;animation-iteration-count:1!important}}
+@keyframes v1{0%,0.000%{opacity:0}0.154%,33.077%{opacity:1}33.846%,100%{opacity:0}}.v1{opacity:0;animation:v1 26.0s linear infinite}
+@keyframes v2{0%,5.769%{opacity:0}6.231%,33.077%{opacity:1}33.846%,100%{opacity:0}}.v2{opacity:0;animation:v2 26.0s linear infinite}
+@keyframes v3{0%,8.654%{opacity:0}9.038%,33.077%{opacity:1}33.846%,100%{opacity:0}}.v3{opacity:0;animation:v3 26.0s linear infinite}
+@keyframes v4{0%,1.538%{opacity:0}1.731%,33.077%{opacity:1}33.846%,100%{opacity:0}}.v4{opacity:0;animation:v4 26.0s linear infinite}
+@keyframes c5{0%,2.885%{transform:translateX(0);animation-timing-function:steps(6,end)}4.615%,100%{transform:translateX(52.6px)}}.c5{animation:c5 26.0s linear infinite}
+@keyframes v6{0%,1.538%{opacity:0}1.731%,5.769%{opacity:1}6.538%,100%{opacity:0}}.v6{opacity:0;animation:v6 26.0s linear infinite}
+@keyframes v7{0%,1.538%{opacity:0}1.615%,4.808%{opacity:1}5.577%,100%{opacity:0}}.v7{opacity:0;animation:v7 26.0s linear infinite}
+@keyframes v8{0%,5.962%{opacity:0}6.154%,8.077%{opacity:1}8.846%,100%{opacity:0}}.v8{opacity:0;animation:v8 26.0s linear infinite}
+@keyframes g9{0%,5.769%{transform:scaleX(0)}8.077%,100%{transform:scaleX(1)}}.g9{transform-box:fill-box;transform-origin:left;animation:g9 26.0s linear infinite}
+@keyframes v10{0%,8.654%{opacity:0}8.808%,33.077%{opacity:1}33.846%,100%{opacity:0}}.v10{opacity:0;animation:v10 26.0s linear infinite}
+@keyframes v11{0%,8.923%{opacity:0}9.077%,33.077%{opacity:1}33.846%,100%{opacity:0}}.v11{opacity:0;animation:v11 26.0s linear infinite}
+@keyframes v12{0%,9.192%{opacity:0}9.346%,33.077%{opacity:1}33.846%,100%{opacity:0}}.v12{opacity:0;animation:v12 26.0s linear infinite}
+@keyframes v13{0%,9.615%{opacity:0}10.000%,33.077%{opacity:1}33.846%,100%{opacity:0}}.v13{opacity:0;animation:v13 26.0s linear infinite}
+@keyframes v14{0%,14.038%{opacity:0}14.500%,33.077%{opacity:1}33.846%,100%{opacity:0}}.v14{opacity:0;animation:v14 26.0s linear infinite}
+@keyframes v15{0%,16.923%{opacity:0}17.308%,33.077%{opacity:1}33.846%,100%{opacity:0}}.v15{opacity:0;animation:v15 26.0s linear infinite}
+@keyframes v16{0%,10.962%{opacity:0}11.154%,33.077%{opacity:1}33.846%,100%{opacity:0}}.v16{opacity:0;animation:v16 26.0s linear infinite}
+@keyframes c17{0%,12.308%{transform:translateX(0);animation-timing-function:steps(2,end)}12.885%,100%{transform:translateX(18.9px)}}.c17{animation:c17 26.0s linear infinite}
+@keyframes v18{0%,10.962%{opacity:0}11.154%,14.038%{opacity:1}14.808%,100%{opacity:0}}.v18{opacity:0;animation:v18 26.0s linear infinite}
+@keyframes v19{0%,10.962%{opacity:0}11.038%,13.077%{opacity:1}13.846%,100%{opacity:0}}.v19{opacity:0;animation:v19 26.0s linear infinite}
+@keyframes v20{0%,14.231%{opacity:0}14.423%,16.346%{opacity:1}17.115%,100%{opacity:0}}.v20{opacity:0;animation:v20 26.0s linear infinite}
+@keyframes g21{0%,14.038%{transform:scaleX(0)}16.346%,100%{transform:scaleX(1)}}.g21{transform-box:fill-box;transform-origin:left;animation:g21 26.0s linear infinite}
+@keyframes v22{0%,16.923%{opacity:0}17.077%,33.077%{opacity:1}33.846%,100%{opacity:0}}.v22{opacity:0;animation:v22 26.0s linear infinite}
+@keyframes v23{0%,17.192%{opacity:0}17.346%,33.077%{opacity:1}33.846%,100%{opacity:0}}.v23{opacity:0;animation:v23 26.0s linear infinite}
+@keyframes v24{0%,17.462%{opacity:0}17.615%,33.077%{opacity:1}33.846%,100%{opacity:0}}.v24{opacity:0;animation:v24 26.0s linear infinite}
+@keyframes v25{0%,17.731%{opacity:0}17.885%,33.077%{opacity:1}33.846%,100%{opacity:0}}.v25{opacity:0;animation:v25 26.0s linear infinite}
+@keyframes v26{0%,42.212%{opacity:0}42.673%,63.077%{opacity:1}63.846%,100%{opacity:0}}.v26{opacity:0;animation:v26 26.0s linear infinite}
+@keyframes v27{0%,45.096%{opacity:0}45.481%,63.077%{opacity:1}63.846%,100%{opacity:0}}.v27{opacity:0;animation:v27 26.0s linear infinite}
+@keyframes v28{0%,34.231%{opacity:0}34.423%,63.077%{opacity:1}63.846%,100%{opacity:0}}.v28{opacity:0;animation:v28 26.0s linear infinite}
+@keyframes c29{0%,35.577%{transform:translateX(0);animation-timing-function:steps(19,end)}41.058%,100%{transform:translateX(162.2px)}}.c29{animation:c29 26.0s linear infinite}
+@keyframes v30{0%,34.231%{opacity:0}34.423%,42.212%{opacity:1}42.981%,100%{opacity:0}}.v30{opacity:0;animation:v30 26.0s linear infinite}
+@keyframes v31{0%,34.231%{opacity:0}34.308%,41.250%{opacity:1}42.019%,100%{opacity:0}}.v31{opacity:0;animation:v31 26.0s linear infinite}
+@keyframes v32{0%,42.404%{opacity:0}42.596%,44.519%{opacity:1}45.288%,100%{opacity:0}}.v32{opacity:0;animation:v32 26.0s linear infinite}
+@keyframes g33{0%,42.212%{transform:scaleX(0)}44.519%,100%{transform:scaleX(1)}}.g33{transform-box:fill-box;transform-origin:left;animation:g33 26.0s linear infinite}
+@keyframes v34{0%,45.096%{opacity:0}45.250%,63.077%{opacity:1}63.846%,100%{opacity:0}}.v34{opacity:0;animation:v34 26.0s linear infinite}
+@keyframes v35{0%,45.404%{opacity:0}45.558%,63.077%{opacity:1}63.846%,100%{opacity:0}}.v35{opacity:0;animation:v35 26.0s linear infinite}
+@keyframes v36{0%,45.712%{opacity:0}45.865%,63.077%{opacity:1}63.846%,100%{opacity:0}}.v36{opacity:0;animation:v36 26.0s linear infinite}
+@keyframes v37{0%,46.019%{opacity:0}46.173%,63.077%{opacity:1}63.846%,100%{opacity:0}}.v37{opacity:0;animation:v37 26.0s linear infinite}
+@keyframes v38{0%,46.327%{opacity:0}46.481%,63.077%{opacity:1}63.846%,100%{opacity:0}}.v38{opacity:0;animation:v38 26.0s linear infinite}
+@keyframes v39{0%,46.635%{opacity:0}46.788%,63.077%{opacity:1}63.846%,100%{opacity:0}}.v39{opacity:0;animation:v39 26.0s linear infinite}
+@keyframes v40{0%,46.942%{opacity:0}47.096%,63.077%{opacity:1}63.846%,100%{opacity:0}}.v40{opacity:0;animation:v40 26.0s linear infinite}
+@keyframes v41{0%,47.250%{opacity:0}47.404%,63.077%{opacity:1}63.846%,100%{opacity:0}}.v41{opacity:0;animation:v41 26.0s linear infinite}
+@keyframes v42{0%,47.558%{opacity:0}47.712%,63.077%{opacity:1}63.846%,100%{opacity:0}}.v42{opacity:0;animation:v42 26.0s linear infinite}
+@keyframes v43{0%,45.096%{opacity:0}45.481%,63.077%{opacity:1}63.846%,100%{opacity:0}}.v43{opacity:0;animation:v43 26.0s linear infinite}
+@keyframes v44{0%,67.596%{opacity:0}68.058%,98.462%{opacity:1}99.231%,100%{opacity:0}}.v44{opacity:0;animation:v44 26.0s linear infinite}
+@keyframes v45{0%,70.481%{opacity:0}70.865%,98.462%{opacity:1}99.231%,100%{opacity:0}}.v45{opacity:0;animation:v45 26.0s linear infinite}
+@keyframes v46{0%,64.231%{opacity:0}64.423%,98.462%{opacity:1}99.231%,100%{opacity:0}}.v46{opacity:0;animation:v46 26.0s linear infinite}
+@keyframes c47{0%,65.577%{transform:translateX(0);animation-timing-function:steps(3,end)}66.442%,100%{transform:translateX(27.3px)}}.c47{animation:c47 26.0s linear infinite}
+@keyframes v48{0%,64.231%{opacity:0}64.423%,67.596%{opacity:1}68.365%,100%{opacity:0}}.v48{opacity:0;animation:v48 26.0s linear infinite}
+@keyframes v49{0%,64.231%{opacity:0}64.308%,66.635%{opacity:1}67.404%,100%{opacity:0}}.v49{opacity:0;animation:v49 26.0s linear infinite}
+@keyframes v50{0%,67.788%{opacity:0}67.981%,69.904%{opacity:1}70.673%,100%{opacity:0}}.v50{opacity:0;animation:v50 26.0s linear infinite}
+@keyframes g51{0%,67.596%{transform:scaleX(0)}69.904%,100%{transform:scaleX(1)}}.g51{transform-box:fill-box;transform-origin:left;animation:g51 26.0s linear infinite}
+@keyframes v52{0%,70.481%{opacity:0}70.635%,98.462%{opacity:1}99.231%,100%{opacity:0}}.v52{opacity:0;animation:v52 26.0s linear infinite}
+@keyframes v53{0%,70.712%{opacity:0}70.865%,98.462%{opacity:1}99.231%,100%{opacity:0}}.v53{opacity:0;animation:v53 26.0s linear infinite}
+@keyframes v54{0%,70.942%{opacity:0}71.096%,98.462%{opacity:1}99.231%,100%{opacity:0}}.v54{opacity:0;animation:v54 26.0s linear infinite}
+@keyframes v55{0%,71.173%{opacity:0}71.327%,98.462%{opacity:1}99.231%,100%{opacity:0}}.v55{opacity:0;animation:v55 26.0s linear infinite}
+@keyframes v56{0%,71.404%{opacity:0}71.558%,98.462%{opacity:1}99.231%,100%{opacity:0}}.v56{opacity:0;animation:v56 26.0s linear infinite}
+@keyframes v57{0%,71.635%{opacity:0}71.788%,98.462%{opacity:1}99.231%,100%{opacity:0}}.v57{opacity:0;animation:v57 26.0s linear infinite}
+@keyframes v58{0%,71.865%{opacity:0}72.019%,98.462%{opacity:1}99.231%,100%{opacity:0}}.v58{opacity:0;animation:v58 26.0s linear infinite}
+@keyframes v59{0%,72.096%{opacity:0}72.250%,98.462%{opacity:1}99.231%,100%{opacity:0}}.v59{opacity:0;animation:v59 26.0s linear infinite}
+@keyframes v60{0%,72.327%{opacity:0}72.481%,98.462%{opacity:1}99.231%,100%{opacity:0}}.v60{opacity:0;animation:v60 26.0s linear infinite}
+@keyframes v61{0%,74.481%{opacity:0}75.635%,98.462%{opacity:1}99.231%,100%{opacity:0}}.v61{opacity:0;animation:v61 26.0s linear infinite}</style>
+<rect width="880" height="382" rx="12" fill="#141414"/>
+<path d="M0 12a12 12 0 0 1 12-12h856a12 12 0 0 1 12 12v24H0z" fill="#222"/>
+<circle cx="22" cy="18" r="6" fill="#ff3355"/><circle cx="42" cy="18" r="6" fill="#444"/><circle cx="62" cy="18" r="6" fill="#444"/>
+<text x="84" y="22" class="title">guest@rowenpm.work: ~/projects</text>
+<g transform="translate(0,36)">
+<g class="v1"><text x="22.0" y="30" class="dim">Last login: Sun Dec 20 on ttys000</text></g>
+<g class="v2"><rect x="0" y="54" width="880" height="26" fill="#1f1f1f"/><rect x="0" y="54" width="3" height="26" fill="#ff3355"/></g>
+<g class="v3"><text x="858.0" y="70" class="ok" text-anchor="end">✓ 0.38s</text></g>
+<g class="v4"><text x="22.0" y="70" class="p">❯</text><text x="38.9" y="70" class="cmd">whoami</text></g>
+<g class="v7"><g class="c5"><rect x="37.9" y="55" width="80.6" height="22" fill="#141414"/><g class="v6"><rect class="blink" x="37.9" y="56" width="9" height="18" fill="#ff3355"/></g></g></g>
+<g class="v8"><g transform="translate(28,93)"><circle r="6" fill="none" stroke="#3a3a3a" stroke-width="2"/><path class="spin" d="M0 -6 A6 6 0 0 1 6 0" fill="none" stroke="#ff3355" stroke-width="2"/></g><text x="38.9" y="98" class="dim">resolving identity…</text><rect x="204.6" y="87" width="180" height="12" fill="#2a2a2a"/><rect class="g9" x="204.6" y="87" width="180" height="12" fill="#ff3355"/></g>
+<g class="v10"><text x="22.0" y="98" class="b">GHCANX</text><text x="81.0" y="98" class="dim">· rowenpm.work · Canada</text></g>
+<g class="v11"><text x="22.0" y="120" class="tx">Full-stack and systems developer: web platforms, privacy payments,</text></g>
+<g class="v12"><text x="22.0" y="142" class="tx">Cloudflare apps and open-source Melee tools.</text></g>
+<g class="v13"><line x1="22" x2="858" y1="156" y2="156" stroke="#333" stroke-dasharray="3 4"/></g>
+<g class="v14"><rect x="0" y="170" width="880" height="26" fill="#1f1f1f"/><rect x="0" y="170" width="3" height="26" fill="#ff3355"/></g>
+<g class="v15"><text x="858.0" y="186" class="ok" text-anchor="end">✓ 0.71s</text></g>
+<g class="v16"><text x="22.0" y="186" class="p">❯</text><text x="38.9" y="186" class="cmd">ls</text></g>
+<g class="v19"><g class="c17"><rect x="37.9" y="171" width="46.9" height="22" fill="#141414"/><g class="v18"><rect class="blink" x="37.9" y="172" width="9" height="18" fill="#ff3355"/></g></g></g>
+<g class="v20"><g transform="translate(28,209)"><circle r="6" fill="none" stroke="#3a3a3a" stroke-width="2"/><path class="spin" d="M0 -6 A6 6 0 0 1 6 0" fill="none" stroke="#ff3355" stroke-width="2"/></g><text x="38.9" y="214" class="dim">reading ~/projects…</text><rect x="204.6" y="203" width="180" height="12" fill="#2a2a2a"/><rect class="g21" x="204.6" y="203" width="180" height="12" fill="#ff3355"/></g>
+<g class="v22"><text x="22.0" y="214" class="tx">▸ melee-unlocked</text><text x="237.0" y="214" class="tx">▸ melee-stagebuilder</text><text x="452.0" y="214" class="tx">◆ manacle</text><text x="667.0" y="214" class="tx">▸ melee-unlocked-stage…</text></g>
+<g class="v23"><text x="22.0" y="236" class="tx">▸ postfalcon-cloudflare</text><text x="237.0" y="236" class="tx">▸ GHCANX</text><text x="452.0" y="236" class="tx">▸ TES3MP-DEPLOYMENT</text><text x="667.0" y="236" class="tx">▸ slippi-direct-link</text></g>
+<g class="v24"><text x="22.0" y="258" class="tx">▸ slippi-js-analyzer</text><text x="237.0" y="258" class="tx">◆ ssbm.win</text><text x="452.0" y="258" class="tx">◆ xmrship.com</text><text x="667.0" y="258" class="tx">◆ endlesscarousel.pink</text></g>
+<g class="v25"><text x="22.0" y="280" class="dim">12 items · ◆ live site · ▸ repo</text></g>
+<g class="v26"><rect x="0" y="14" width="880" height="26" fill="#1f1f1f"/><rect x="0" y="14" width="3" height="26" fill="#ff3355"/></g>
+<g class="v27"><text x="858.0" y="30" class="ok" text-anchor="end">✓ 0.62s</text></g>
+<g class="v28"><text x="22.0" y="30" class="p">❯</text><text x="38.9" y="30" class="cmd">open melee-unlocked</text></g>
+<g class="v31"><g class="c29"><rect x="37.9" y="15" width="190.2" height="22" fill="#141414"/><g class="v30"><rect class="blink" x="37.9" y="16" width="9" height="18" fill="#ff3355"/></g></g></g>
+<g class="v32"><g transform="translate(28,53)"><circle r="6" fill="none" stroke="#3a3a3a" stroke-width="2"/><path class="spin" d="M0 -6 A6 6 0 0 1 6 0" fill="none" stroke="#ff3355" stroke-width="2"/></g><text x="38.9" y="58" class="dim">fetching project…</text><rect x="187.7" y="47" width="180" height="12" fill="#2a2a2a"/><rect class="g33" x="187.7" y="47" width="180" height="12" fill="#ff3355"/></g>
+<g class="v34"><text x="38.0" y="58" class="b">melee-unlocked</text><text x="164.4" y="58" class="dim">repository · Melee &amp; Slippi</text></g>
+<g class="v35"><text x="38.0" y="80" class="tx">Super Smash Bros. Melee as a true source port for Windows and Linux:</text></g>
+<g class="v36"><text x="38.0" y="102" class="tx">compiled natively from decompiled C, no emulation, unlocked FPS,</text></g>
+<g class="v37"><text x="38.0" y="124" class="tx">Slippi and YouGame rollback online play.</text></g>
+<g class="v38"><text x="38.0" y="146" class="dim">lang</text><text x="113.9" y="146" class="tx">C++</text></g>
+<g class="v39"><text x="38.0" y="168" class="dim">license</text><text x="113.9" y="168" class="tx">GPL-3.0</text></g>
+<g class="v40"><text x="38.0" y="190" class="dim">fork of</text><text x="113.9" y="190" class="tx">Hero88go/melee-unlocked</text></g>
+<g class="v41"><text x="38.0" y="212" class="dim">tags</text><text x="113.9" y="212" class="r">#source-port #rollback #windows #linux #slippi</text></g>
+<g class="v42"><text x="38.0" y="234" class="dim">repo</text><text x="113.9" y="234" class="u">github.com/GHCANX/melee-unlocked</text></g>
+<g class="v43"><rect x="22" y="42" width="3" height="202" fill="#ff3355"/></g>
+<g class="v44"><rect x="0" y="14" width="880" height="26" fill="#1f1f1f"/><rect x="0" y="14" width="3" height="26" fill="#ff3355"/></g>
+<g class="v45"><text x="858.0" y="30" class="ok" text-anchor="end">✓ 0.54s</text></g>
+<g class="v46"><text x="22.0" y="30" class="p">❯</text><text x="38.9" y="30" class="cmd">log</text></g>
+<g class="v49"><g class="c47"><rect x="37.9" y="15" width="55.3" height="22" fill="#141414"/><g class="v48"><rect class="blink" x="37.9" y="16" width="9" height="18" fill="#ff3355"/></g></g></g>
+<g class="v50"><g transform="translate(28,53)"><circle r="6" fill="none" stroke="#3a3a3a" stroke-width="2"/><path class="spin" d="M0 -6 A6 6 0 0 1 6 0" fill="none" stroke="#ff3355" stroke-width="2"/></g><text x="38.9" y="58" class="dim">reading git log…</text><rect x="179.3" y="47" width="180" height="12" fill="#2a2a2a"/><rect class="g51" x="179.3" y="47" width="180" height="12" fill="#ff3355"/></g>
+<g class="v52"><text x="22.0" y="58" class="r">2026-12-20</text><text x="123.2" y="58" class="tx">▸ melee-unlocked</text></g>
+<g class="v53"><text x="22.0" y="80" class="r">2026-12-19</text><text x="123.2" y="80" class="tx">▸ melee-stagebuilder</text></g>
+<g class="v54"><text x="22.0" y="102" class="r">2026-12-19</text><text x="123.2" y="102" class="tx">▸ manacle</text></g>
+<g class="v55"><text x="22.0" y="124" class="r">2026-12-17</text><text x="123.2" y="124" class="tx">▸ melee-unlocked-stagebuilder</text></g>
+<g class="v56"><text x="22.0" y="146" class="r">2026-12-17</text><text x="123.2" y="146" class="tx">▸ postfalcon-cloudflare</text></g>
+<g class="v57"><text x="22.0" y="168" class="r">2026-12-14</text><text x="123.2" y="168" class="tx">▸ GHCANX</text></g>
+<g class="v58"><text x="22.0" y="190" class="r">2026-12-10</text><text x="123.2" y="190" class="tx">▸ TES3MP-DEPLOYMENT</text></g>
+<g class="v59"><text x="22.0" y="212" class="r">2026-11-25</text><text x="123.2" y="212" class="tx">▸ slippi-direct-link</text></g>
+<g class="v60"><text x="22.0" y="234" class="r">2026-10-16</text><text x="123.2" y="234" class="tx">▸ slippi-js-analyzer</text></g>
+<g class="v61"><rect x="22" y="254" width="836" height="40" fill="#ff3355"/><text x="38.0" y="279" class="cta">▶  Click to open the live terminal and explore every project</text></g>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0NTYxOGM4Ni1lNDQ1LTRkNTQtODY3MC1mYmY0N2QzNTU5ZDAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLBpjZQnJsraXvt/Ix+nWbUAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjNjA2NmE2Yi04ZDU2LTRkOWQtYjYwZC1mY2I3ZTc4ZTg4YjlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoiGCZ/Gjcr0JiVlU4EFxTtAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggApg/96jdKkd8hLEyDvVGrKEjfSxzjNRalEJ8Rxr5Kx2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaO/8vYuY7jaqMghU6rTOJLIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIEH9ems5J0M6zoB8HMJJTz+BU7Bl2nkWCr2kkEIywAw1ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUZLZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjQ1NjE4Yzg2LWU0NDUtNGQ1NC04NjcwLWZiZjQ3ZDM1NTlkMC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjNkMWZmMTQyLWNlMjEtNGJkNC04MWU5LWY3NzNkZmRlYTYwZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCACmD/3qN0qR3yEsTIO9UasoSN9LHOM1FqUQnxHGvkrHaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgglClvrP2UP2clX/sjx8MRiIXOvzyyZnNKLKeJu8WAfDKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggxiOAsk/OWNRsVrkWFoUpC64NI6UIBGugdSvP+Nh9x1t0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQIIJ8MAbgPBq3Ry9Cf2VbAo7YYBLaJIfzLm+c41K5e6JBNYE/Vu8hZZ5sg80j9tGiqNQe0ISGP7k25hqao/K8cY=</c2pa:manifest></metadata></svg>
