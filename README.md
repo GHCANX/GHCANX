@@ -18,3 +18,6 @@ Full-stack and systems developer in Toronto. I build web platforms on **Cloudfla
 - **[slippi-direct-link](https://github.com/GHCANX/slippi-direct-link)**: click-to-connect deep links for Slippi netplay
 
 **Stack:** Python · PHP · TypeScript · Bash · SQL · Laravel · Odoo · Cloudflare · Docker · Nginx · Redis
+<a href="https://ghcanx.github.io">
+  <img src="./terminal.svg" alt="Animated terminal tour of my projects. Click to try the live version." width="100%">
+</a>
